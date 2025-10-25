@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "claude-ltm": {
+      "command": "/home/YOUR_USERNAME/.cargo/bin/cltm-server",
+      "args": [],
+      "env": {
+        "OPENSEARCH_ENDPOINT": "https://your-opensearch-endpoint.region.es.amazonaws.com",
+        "OPENSEARCH_USERNAME": "your-username",
+        "OPENSEARCH_PASSWORD": "your-password",
+        "OPENSEARCH_INDEX": "claude-memories",
+        "RUST_LOG": "info"
+      }
+    }
+  }
+}
